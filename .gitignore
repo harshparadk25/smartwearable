@@ -20,8 +20,6 @@ coverage/
 *.lcov
 
 # Env files
-.env
-.env.*
 !.env.example
 
 # OS files
@@ -30,7 +28,6 @@ Thumbs.db
 Desktop.ini
 
 # Editor/IDE
-.vscode/
 !.vscode/extensions.json
 .idea/
 *.suo
@@ -52,3 +49,5 @@ ENV/
 *.swp
 temp_auto_push.bat
 temp_interactive_push.bat
+branch_structure.json
+config.bat
